@@ -5,8 +5,8 @@
 # `homebrew-majordomo` tap repo, alongside the plain `majordomo` cask built from
 # the public repo (see docs/DISTRIBUTION.md).
 cask "majordomo-full" do
-  version "1.0.163"
-  sha256 "9a587dda8da1f0207552fbe9f4aa8b4f458cc0307328b67849f5777839b42f0f"
+  version "1.0.164"
+  sha256 "26e15061d8590a17bf7164876d410a44e524f6824106b0ada8014f370a90a5dd"
 
   # Versioned filename on purpose: a stable URL lets Cloudflare serve the PREVIOUS
   # release from cache under the new checksum, which fails every install until the
